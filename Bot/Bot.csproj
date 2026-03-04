@@ -31,4 +31,15 @@
         <Content Include="bin\Debug\net10.0\System.Composition.Hosting.dll"/>
     </ItemGroup>
 
+    <!--
+        Get libdave here:
+        https://netcord.dev/guides/basic-concepts/installing-native-dependencies.html
+        https://github.com/discord/libdave/releases
+    -->
+    <ItemGroup>
+        <None Include="native/libdave.so">
+            <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+            <Link>libdave.so</Link>
+        </None>
+    </ItemGroup>
 </Project>
