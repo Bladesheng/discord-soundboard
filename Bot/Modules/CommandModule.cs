@@ -254,7 +254,7 @@ public class CommandModule(SoundboardDbContext dbContext, ILogger<CommandModule>
             .Chunk(5)
             .Select(soundsChunk => new ActionRowProperties
             {
-                Buttons = soundsChunk.Select(sound => new ButtonProperties(
+                Components = soundsChunk.Select(sound => new ButtonProperties(
                     $"soundButton:{sound.Id}",
                     sound.Name,
                     // EmojiProperties.Standard("👋"),

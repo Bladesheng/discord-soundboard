@@ -2,32 +2,33 @@
 
     <PropertyGroup>
         <OutputType>Exe</OutputType>
-        <TargetFramework>net9.0</TargetFramework>
+        <TargetFramework>net10.0</TargetFramework>
         <ImplicitUsings>enable</ImplicitUsings>
         <Nullable>enable</Nullable>
         <UserSecretsId>a23eeb88-89fe-4aa9-9eab-57c988355978</UserSecretsId>
     </PropertyGroup>
 
     <ItemGroup>
-        <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="9.0.8">
+        <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.3">
             <PrivateAssets>all</PrivateAssets>
             <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
         </PackageReference>
-        <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="9.0.8"/>
-        <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="9.0.8">
+        <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="10.0.3"/>
+        <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="10.0.3">
             <PrivateAssets>all</PrivateAssets>
             <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
         </PackageReference>
-        <PackageReference Include="Microsoft.Extensions.Hosting" Version="9.0.8"/>
-        <PackageReference Include="Microsoft.Extensions.Logging" Version="9.0.8" />
-        <PackageReference Include="Microsoft.Extensions.Logging.Console" Version="9.0.8" />
-        <PackageReference Include="NetCord" Version="1.0.0-alpha.410"/>
-        <PackageReference Include="NetCord.Hosting" Version="1.0.0-alpha.410"/>
-        <PackageReference Include="NetCord.Hosting.Services" Version="1.0.0-alpha.410"/>
+        <PackageReference Include="Microsoft.Extensions.Hosting" Version="10.0.3"/>
+        <PackageReference Include="Microsoft.Extensions.Logging" Version="10.0.3"/>
+        <PackageReference Include="Microsoft.Extensions.Logging.Console" Version="10.0.3"/>
+        <PackageReference Include="NetCord" Version="1.0.0-alpha.469"/>
+        <PackageReference Include="NetCord.Hosting" Version="1.0.0-alpha.469"/>
+        <PackageReference Include="NetCord.Hosting.Services" Version="1.0.0-alpha.469"/>
     </ItemGroup>
 
     <ItemGroup>
         <Content Include="appsettings*.json" CopyToOutputDirectory="PreserveNewest"/>
+        <Content Include="bin\Debug\net10.0\System.Composition.Hosting.dll"/>
     </ItemGroup>
 
 </Project>

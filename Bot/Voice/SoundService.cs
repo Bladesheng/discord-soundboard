@@ -89,7 +89,7 @@ public class SoundService(ILogger<SoundService> logger)
         );
 
         // Create a stream that sends voice to Discord.
-        var outStream = voiceClient.CreateOutputStream();
+        var outStream = voiceClient.CreateVoiceStream();
 
         // We create this stream to automatically convert the PCM data returned by FFmpeg to Opus data.
         // The Opus data is then written to 'outStream' that sends the data to Discord.

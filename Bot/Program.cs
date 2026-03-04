@@ -36,6 +36,5 @@ var host = builder.Build();
 host.AddComponentInteraction<ButtonInteractionContext>("ping", () => "Pong!");
 
 host.AddModules(typeof(Program).Assembly);
-host.UseGatewayHandlers();
 
 await host.RunAsync();
