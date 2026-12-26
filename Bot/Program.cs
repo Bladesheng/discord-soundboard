@@ -14,15 +14,15 @@ using Microsoft.Extensions.Logging;
 
 var builder = Host.CreateApplicationBuilder(args);
 
-var connectionString = builder.Configuration.GetConnectionString("DbPath") ??
-                       throw new InvalidOperationException("`DbPath` connection string not found");
+var connectionString = builder.Configuration.GetConnectionString("PostgresConnection") ??
+                       throw new InvalidOperationException("`PostgresConnection` connection string not found");
 
 builder.Logging
     .AddConsole();
 
 builder.Services
     .AddDbContext<SoundboardDbContext>(options =>
-        options.UseSqlite(connectionString)
+        options.UseNpgsql(connectionString)
     )
     .AddDiscordGateway()
     .AddGatewayHandlers(typeof(Program).Assembly)
@@ -32,6 +32,12 @@ builder.Services
 
 
 var host = builder.Build();
+
+// Apply pending migrations on every startup / deploy.
+using (var scope = host.Services.CreateScope())
+{
+    scope.ServiceProvider.GetRequiredService<SoundboardDbContext>().Database.Migrate();
+}
 
 host.AddComponentInteraction<ButtonInteractionContext>("ping", () => "Pong!");
 

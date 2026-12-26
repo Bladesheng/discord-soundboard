@@ -15,10 +15,10 @@ You can upload and fully manage the sounds through the bot's commands:
   own [Discord token](https://netcord.dev/guides/getting-started/making-a-bot.html?tabs=bare-bones#retrieving-your-discord-bot-token)
 
 
-- Run migrations:
+- Create the local Postgres database (migrations run automatically on startup):
 
 ```bash
-dotnet ef database update
+sudo -u postgres psql -c "CREATE DATABASE discordsoundboard OWNER dev;"
 ```
 
 - Copy `secrets.example.json` to your `secrets.json` secret manager and provide your own Discord

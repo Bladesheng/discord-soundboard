@@ -12,26 +12,26 @@
     </PropertyGroup>
 
     <ItemGroup>
-        <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.3">
+        <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.15">
             <PrivateAssets>all</PrivateAssets>
             <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
         </PackageReference>
-        <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="10.0.3"/>
-        <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="10.0.3">
+        <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="10.0.15">
             <PrivateAssets>all</PrivateAssets>
             <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
         </PackageReference>
-        <PackageReference Include="Microsoft.Extensions.Hosting" Version="10.0.3"/>
-        <PackageReference Include="Microsoft.Extensions.Logging" Version="10.0.3"/>
-        <PackageReference Include="Microsoft.Extensions.Logging.Console" Version="10.0.3"/>
-        <PackageReference Include="NetCord" Version="1.0.0-alpha.469"/>
-        <PackageReference Include="NetCord.Hosting" Version="1.0.0-alpha.469"/>
-        <PackageReference Include="NetCord.Hosting.Services" Version="1.0.0-alpha.469"/>
+        <PackageReference Include="Microsoft.Extensions.Hosting" Version="10.0.15" />
+        <PackageReference Include="Microsoft.Extensions.Logging" Version="10.0.15" />
+        <PackageReference Include="Microsoft.Extensions.Logging.Console" Version="10.0.15" />
+        <PackageReference Include="NetCord" Version="1.0.0-alpha.469" />
+        <PackageReference Include="NetCord.Hosting" Version="1.0.0-alpha.469" />
+        <PackageReference Include="NetCord.Hosting.Services" Version="1.0.0-alpha.469" />
+        <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="10.0.4" />
     </ItemGroup>
 
     <ItemGroup>
-        <Content Include="appsettings*.json" CopyToOutputDirectory="PreserveNewest"/>
-        <Content Include="bin\Debug\net10.0\System.Composition.Hosting.dll"/>
+        <Content Include="appsettings*.json" CopyToOutputDirectory="PreserveNewest" />
+        <Content Include="bin\Debug\net10.0\System.Composition.Hosting.dll" />
     </ItemGroup>
 
     <!--
