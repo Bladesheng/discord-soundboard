@@ -1,0 +1,9 @@
+bin/
+obj/
+native/
+appsettings.Development.json
+secrets.example.json
+Dockerfile
+.dockerignore
+compose.yaml
+.env*

@@ -1,0 +1,21 @@
+# Production. On the server, next to a .env file (see .env.example)
+services:
+  bot:
+    image: discordsoundboard:latest
+    restart: unless-stopped
+    environment:
+      # One line per entry with a "<N>" priority prefix; the Grafana Agent turns it into the level label.
+      Logging__Console__FormatterName: systemd
+      # GSS (Kerberos) encryption off: Npgsql tries it by default, the image has no libgssapi, so it logs an error.
+      ConnectionStrings__PostgresConnection: Host=postgres;Database=discordsoundboard;Username=discordsoundboard;Password=${DB_PASSWORD};GSS Encryption Mode=Disable
+      Discord__Token: ${DISCORD_TOKEN}
+    volumes:
+      # Uploaded sounds. Same path as inside the container, because the database stores absolute file paths.
+      # Must be writable by the container user (uid 1654): chown -R 1654:1654 /var/lib/DiscordSoundboard
+      - /var/lib/DiscordSoundboard:/var/lib/DiscordSoundboard
+    networks:
+      - postgres
+
+networks:
+  postgres:
+    external: true
